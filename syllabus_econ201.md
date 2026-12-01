@@ -133,18 +133,18 @@ We will also use [DAGitty](https://dagitty.net/), a website for drawing and anal
 | 10/27/26 | Causal diagrams | Effect 6 & 7 |
 | 10/29/26 | Causal diagrams | Effect 6 & 7 |
 | 11/03/26 | *No class — Election Day* | |
-| 11/05/26 | Building models using DAGs (continued) | Effect 8 |
-| 11/10/26 | Building models using DAGs (continued) | Effect 8 |
+| 11/05/26 | Building models using DAGs | Effect 8 |
+| 11/10/26 | Building models using DAGs | Effect 8 |
 | 11/12/26 | Model building in the real world | |
 | 11/17/26 | Instrumental variables | Effect 19.1 |
-| 11/19/26 | Instrumental variables (continued) | Effect 19.2 (skim) |
+| 11/19/26 | Instrumental variables | Effect 19.2 (skim) |
 | 11/24/26 | *No class — Wednesday Schedule* | |
 | 11/26/26 | *No class — Thanksgiving* | |
-| 12/01/26 | Intro to Panel data | Effect 16.1 |
-| 12/03/26 | Difference-in-differences | Effect 18.1 |
-| 12/08/26 | Fun with cats / Hypothetical thinking (TBD) | (TBD) |
+| 12/01/26 | Intro to Panel data | Effect 16.1 & 18.1 |
+| 12/03/26 | Hypothetical thinking | LST 16 & 27 |
+| 12/08/26 | Hypothetical thinking | LST 28 & 29 |
 | 12/10/26 | Presenting statistical results | |
-| 12/15/26 | Final Review & Last Day of Classes | |
+| 12/15/26 | Final Review | |
 | 12/21/26 | **Final Exam** | |
 
 ---
