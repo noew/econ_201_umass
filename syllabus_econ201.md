@@ -141,8 +141,8 @@ We will also use [DAGitty](https://dagitty.net/), a website for drawing and anal
 | 11/24/26 | *No class — Wednesday Schedule* | |
 | 11/26/26 | *No class — Thanksgiving* | |
 | 12/01/26 | Intro to Panel data | Effect 16.1 & 18.1 |
-| 12/03/26 | Hypothetical thinking | LST 16 & 27 |
-| 12/08/26 | Hypothetical thinking | LST 28 & 29 |
+| 12/03/26 | Hypothetical thinking & Likelihood | LST 16 & 27 |
+| 12/08/26 | How to avoid bad statistics | LST 28 & 29 |
 | 12/10/26 | Presenting statistical results | |
 | 12/15/26 | Final Review | |
 | 12/21/26 | **Final Exam** | |
