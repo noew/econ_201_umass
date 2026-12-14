@@ -169,7 +169,7 @@ We will also use [DAGitty](https://dagitty.net/), a website for drawing and anal
 While attendance is not explicitly graded, regular attendance is essential for success. Live quizzes will take place during class.
 
 **Lab attendance:**  
-Lab attendance is **strongly recommended**. Labs provide hands-on practice with the coding skills you need for worksheets and the project. If you must miss lab, review the lab materials on Canvas and complete the exercises on your own.
+Lab attendance is strongly recommended, and is required on days devoted to group work. Labs provide hands-on practice with the coding skills you need for worksheets and the project. If you must miss lab, review the lab materials on Canvas and complete the exercises on your own.
 
 **SI Sessions:**  
 SI sessions are optional but highly encouraged, especially if you find yourself struggling with the material.
